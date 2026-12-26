@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy 1-Month Anniversary, My Love</title>
+
+    <!-- Google Fonts: Playfair Display, Dancing Script, Lato & Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        ivory: '#FFF8F3',
+                        blush: '#FBECE4',
+                        burgundy: '#7A1C33',
+                        'burgundy-dark': '#521121',
+                        'dusty-rose': '#D46A7E',
+                        gold: '#C9A25B',
+                        'gold-light': '#E6CE9A',
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        script: ['"Dancing Script"', 'cursive'],
+                        sans: ['"Lato"', '"Poppins"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="antialiased selection:bg-dusty-rose/25 selection:text-burgundy">
+
+    <!-- Background Dreamy Canvas (Petals & Golden Dust) -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Foreground Celebration Canvas (Sparkles, Confetti & Heart Fountain) -->
+    <canvas id="fx-canvas"></canvas>
+
+    <!-- =====================================================
+         1. WAX-SEALED ENVELOPE OPENING SCREEN
+         ===================================================== -->
+    <section id="envelope-screen" class="fixed inset-0 z-30 flex flex-col items-center justify-center px-6 text-center">
+        <div class="mb-8 space-y-2">
+            <p class="text-xs uppercase tracking-[0.26em] text-gold font-semibold">For <span class="bind-wife-name">My
+                    Love</span></p>
+            <h1 class="font-serif italic text-2xl sm:text-3xl text-burgundy font-medium">
+                A little something for our first month
+            </h1>
+        </div>
+
+        <div class="envelope-float">
+            <div id="envelope" class="envelope-wrapper" role="button" tabindex="0"
+                aria-label="Tap the wax seal to open">
+                <div class="envelope-back"></div>
+
+                <div class="envelope-letter">
+                    <span class="text-[10px] uppercase tracking-[0.22em] text-gold font-semibold mb-1">30 Days of
+                        Us</span>
+                    <p class="font-serif italic text-lg text-burgundy">Happy 1-Month Anniversary</p>
+                    <div class="w-12 h-[1px] bg-gold/50 my-2"></div>
+                    <p class="font-script text-xl text-dusty-rose">With all my heart</p>
+                </div>
+
+                <div class="envelope-front"></div>
+
+                <div class="envelope-flap">
+                    <svg viewBox="0 0 370 132" preserveAspectRatio="none">
+                        <path d="M0,0 L370,0 L185,124 Z" fill="#FCF2EC" stroke="rgba(201,162,91,0.35)"
+                            stroke-width="1.5" />
+                    </svg>
+                </div>
+
+                <div id="wax-seal" class="wax-seal">
+                    <svg class="w-5 h-5 text-gold-light mb-0.5 drop-shadow" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+                    </svg>
+                    <span
+                        class="font-serif text-[10px] tracking-wider text-amber-100 font-semibold leading-tight">Open<br>My
+                        Love</span>
+                </div>
+            </div>
+        </div>
+
+        <p id="tap-prompt" class="mt-10 text-sm text-burgundy/80 tracking-wide flex items-center gap-2 animate-pulse">
+            <span class="w-1.5 h-1.5 rounded-full bg-gold"></span>
+            Tap the wax seal to open
+            <span class="w-1.5 h-1.5 rounded-full bg-gold"></span>
+        </p>
+    </section>
+
+    <!-- =====================================================
+         2. MAIN ANNIVERSARY EXPERIENCE
+         ===================================================== -->
+    <main id="main-content" class="relative z-10 hidden max-w-4xl mx-auto px-4 sm:px-8 pt-16 pb-24 space-y-20">
+
+        <!-- HERO SECTION -->
+        <header class="text-center space-y-4 reveal-item">
+            <div
+                class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass-card text-xs uppercase tracking-[0.22em] text-gold font-semibold">
+                <span>✦</span> <span class="bind-wedding-date">30 Days of Forever</span> <span>✦</span>
+            </div>
+
+            <h1 class="font-serif text-4xl sm:text-5xl md:text-6xl font-semibold text-burgundy leading-tight">
+                Happy 1-Month Anniversary, <br>
+                <span class="font-script font-normal text-5xl sm:text-6xl md:text-7xl text-dusty-rose bind-wife-name">My
+                    Love</span>
+            </h1>
+
+            <p class="text-sm sm:text-base text-burgundy/75 max-w-lg mx-auto font-light">
+                Every frame, every laugh, and every quiet morning of our first month together—captured right here.
+            </p>
+        </header>
+
+        <!-- =====================================================
+             3. ANIMATED PHOTO MEMORY SHOWCASE (PRIMARY FEATURE)
+             ===================================================== -->
+        <section class="reveal-item space-y-6" aria-label="Our First Month in Frames">
+            <div class="text-center space-y-2">
+                <p class="text-xs uppercase tracking-[0.24em] text-gold font-semibold">Animated Keepsake</p>
+                <h2 class="font-serif text-3xl sm:text-4xl text-burgundy">Our First Month in Frames</h2>
+            </div>
+
+            <!-- Mode Switcher Pill Bar -->
+            <div class="flex flex-wrap items-center justify-center gap-2">
+                <div class="inline-flex p-1.5 rounded-full glass-card border border-gold/30 gap-1">
+                    <button data-mode="cinematic"
+                        class="mode-pill px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-all cursor-pointer bg-burgundy text-ivory shadow-sm">
+                        Cinematic Reel
+                    </button>
+                    <button data-mode="carousel"
+                        class="mode-pill px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-all cursor-pointer text-burgundy hover:bg-blush/80">
+                        3D Polaroid Carousel
+                    </button>
+                    <button data-mode="gallery"
+                        class="mode-pill px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-all cursor-pointer text-burgundy hover:bg-blush/80">
+                        Floating Gallery
+                    </button>
+                </div>
+            </div>
+
+            <!-- MODE A: CINEMATIC REEL (Ken Burns Slideshow) -->
+            <div id="mode-cinematic" class="photo-mode-panel max-w-3xl mx-auto space-y-3">
+                <div id="cinematic-stage" class="cinematic-stage">
+                    <div id="cinematic-slides-container" class="w-full h-full"></div>
+                    <div class="cinematic-vignette"></div>
+
+                    <!-- Floating Caption Overlay -->
+                    <div class="absolute bottom-5 left-5 right-5 z-10 flex items-end justify-between gap-4">
+                        <div class="space-y-1">
+                            <div class="flex items-center gap-2">
+                                <span id="cinematic-date"
+                                    class="px-2.5 py-0.5 rounded-full bg-gold/25 border border-gold-light/40 text-[10px] uppercase tracking-[0.2em] text-gold-light font-semibold">Day
+                                    1</span>
+                                <span id="cinematic-counter"
+                                    class="text-[11px] uppercase tracking-[0.2em] text-white/80 font-medium">1 of
+                                    5</span>
+                            </div>
+                            <p id="cinematic-caption"
+                                class="font-serif italic text-lg sm:text-2xl text-white drop-shadow-md">Our Wedding Day
+                            </p>
+                        </div>
+
+                        <!-- Play / Pause & Prev / Next Controls -->
+                        <div class="flex items-center gap-2 shrink-0">
+                            <button id="cinematic-prev" aria-label="Previous photo"
+                                class="w-9 h-9 rounded-full bg-white/15 hover:bg-white/25 backdrop-blur-md text-white flex items-center justify-center transition cursor-pointer border border-white/20">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2"
+                                    viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+                                </svg>
+                            </button>
+                            <button id="cinematic-play-pause" aria-label="Play or pause slideshow"
+                                class="w-10 h-10 rounded-full bg-gold/90 hover:bg-gold text-burgundy-dark flex items-center justify-center transition shadow-md cursor-pointer">
+                                <svg id="icon-pause" class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M6 4h4v16H6V4zm8 0h4v16h-4V4z" />
+                                </svg>
+                                <svg id="icon-play" class="w-4 h-4 hidden" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M8 5v14l11-7z" />
+                                </svg>
+                            </button>
+                            <button id="cinematic-next" aria-label="Next photo"
+                                class="w-9 h-9 rounded-full bg-white/15 hover:bg-white/25 backdrop-blur-md text-white flex items-center justify-center transition cursor-pointer border border-white/20">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2"
+                                    viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Progress Bar -->
+                    <div class="absolute bottom-0 left-0 right-0 h-1 bg-white/20 z-10">
+                        <div id="cinematic-progress" class="h-full bg-gradient-to-r from-gold-light to-dusty-rose w-0">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MODE B: 3D POLAROID CAROUSEL -->
+            <div id="mode-carousel" class="photo-mode-panel hidden space-y-4">
+                <div id="carousel-stage" class="carousel-stage"></div>
+                <div class="flex items-center justify-center gap-4">
+                    <button id="carousel-prev"
+                        class="glass-card w-10 h-10 rounded-full flex items-center justify-center text-burgundy hover:bg-white transition cursor-pointer"
+                        aria-label="Previous polaroid">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+                        </svg>
+                    </button>
+                    <span class="text-xs text-burgundy/70 tracking-wide">Swipe or tap a polaroid</span>
+                    <button id="carousel-next"
+                        class="glass-card w-10 h-10 rounded-full flex items-center justify-center text-burgundy hover:bg-white transition cursor-pointer"
+                        aria-label="Next polaroid">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- MODE C: FLOATING GALLERY -->
+            <div id="mode-gallery" class="photo-mode-panel hidden">
+                <div id="gallery-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-5 sm:gap-7 pt-3 px-2">
+                </div>
+                <p class="text-center text-xs text-burgundy/65 mt-5">Tap any hanging memory to view it up close</p>
+            </div>
+        </section>
+
+        <!-- =====================================================
+             4. ANIMATED MILESTONE COUNTER STRIP
+             ===================================================== -->
+        <section id="milestones-section" class="reveal-item max-w-2xl mx-auto" aria-label="Our First Month Milestones">
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3.5 sm:gap-4">
+                <div
+                    class="glass-card rounded-2xl p-4 sm:p-5 text-center transition-transform duration-300 hover:-translate-y-1">
+                    <div class="font-serif text-3xl sm:text-4xl font-bold text-burgundy counter" data-target="1">0</div>
+                    <div class="text-xs uppercase tracking-widest text-gold mt-1 font-semibold">Month</div>
+                </div>
+                <div
+                    class="glass-card rounded-2xl p-4 sm:p-5 text-center transition-transform duration-300 hover:-translate-y-1">
+                    <div class="font-serif text-3xl sm:text-4xl font-bold text-burgundy counter" data-target="30">0
+                    </div>
+                    <div class="text-xs uppercase tracking-widest text-gold mt-1 font-semibold">Days</div>
+                </div>
+                <div
+                    class="glass-card rounded-2xl p-4 sm:p-5 text-center transition-transform duration-300 hover:-translate-y-1">
+                    <div class="font-serif text-3xl sm:text-4xl font-bold text-burgundy counter" data-target="720">0
+                    </div>
+                    <div class="text-xs uppercase tracking-widest text-gold mt-1 font-semibold">Hours</div>
+                </div>
+                <div
+                    class="glass-card rounded-2xl p-4 sm:p-5 text-center transition-transform duration-300 hover:-translate-y-1">
+                    <div class="font-serif text-3xl sm:text-4xl font-bold text-dusty-rose">∞</div>
+                    <div class="text-xs uppercase tracking-widest text-gold mt-1 font-semibold">Forever To Go</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================
+             5. TAPPABLE "REASONS I LOVE YOU" CARD DECK
+             ===================================================== -->
+        <section class="reveal-item space-y-6 text-center max-w-xl mx-auto">
+            <div class="space-y-1.5">
+                <p class="text-xs uppercase tracking-[0.22em] text-gold font-semibold">Little Things I Adore</p>
+                <h2 class="font-serif text-2xl sm:text-3xl text-burgundy">Tap for a Reason I Love You</h2>
+            </div>
+
+            <div id="card-deck" class="deck-container"></div>
+
+            <div class="flex items-center justify-center gap-3 text-xs text-burgundy/75">
+                <span id="card-counter" class="font-semibold tracking-wider">1 / 6</span>
+                <span>•</span>
+                <span>Tap card for next note</span>
+            </div>
+        </section>
+
+        <!-- =====================================================
+             6. HEARTFELT LOVE LETTER CARD
+             ===================================================== -->
+        <section class="reveal-item max-w-2xl mx-auto">
+            <div class="stationery-card rounded-3xl p-7 sm:p-11 text-left space-y-5">
+                <div class="flex items-center justify-between border-b border-gold/25 pb-4">
+                    <span class="font-serif italic text-xl sm:text-2xl text-burgundy">Dearest <span
+                            class="bind-wife-name">My Love</span>,</span>
+                    <div
+                        class="w-9 h-9 rounded-full bg-gradient-to-br from-burgundy to-burgundy-dark text-gold-light flex items-center justify-center shadow-md border border-gold/60 text-sm">
+                        ♥</div>
+                </div>
+
+                <div id="letter-body"
+                    class="space-y-4 text-sm sm:text-base leading-relaxed text-burgundy/90 font-light whitespace-pre-line">
+                </div>
+
+                <div class="pt-4 text-right">
+                    <p class="text-xs uppercase tracking-[0.2em] text-gold font-semibold mb-1">Always &amp; Completely,
+                    </p>
+                    <p class="font-script text-3xl sm:text-4xl text-burgundy bind-your-name">Forever Yours</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================
+             7. INTERACTIVE "SHOWER WITH LOVE" FINALE
+             ===================================================== -->
+        <section class="reveal-item text-center pt-4 space-y-5">
+            <p class="font-serif italic text-lg text-burgundy/85">One month down, a lifetime to go.</p>
+
+            <button id="send-love-btn"
+                class="love-btn inline-flex items-center gap-3 px-8 py-4 rounded-full text-ivory font-medium tracking-wide text-sm sm:text-base cursor-pointer">
+                <svg class="w-5 h-5 text-gold-light" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                        d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+                </svg>
+                <span>Shower with Love</span>
+            </button>
+        </section>
+    </main>
+
+    <!-- =====================================================
+         LIGHTBOX MODAL (For Floating Gallery & Polaroids)
+         ===================================================== -->
+    <div id="lightbox-modal"
+        class="fixed inset-0 z-50 hidden bg-burgundy-dark/85 backdrop-blur-md flex items-center justify-center p-4">
+        <button id="lightbox-close" aria-label="Close lightbox"
+            class="absolute top-5 right-5 w-10 h-10 rounded-full bg-white/15 hover:bg-white/25 text-white flex items-center justify-center cursor-pointer transition">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+        </button>
+        <div class="bg-white p-3 sm:p-4 pb-8 rounded-lg max-w-2xl w-full shadow-2xl transform transition-all">
+            <img id="lightbox-img" src="" alt="Anniversary memory"
+                class="w-full max-h-[70vh] object-contain rounded bg-blush/40">
+            <div class="text-center mt-4 space-y-1">
+                <p id="lightbox-date" class="text-[11px] uppercase tracking-[0.22em] text-gold font-semibold"></p>
+                <p id="lightbox-caption" class="font-script text-2xl sm:text-3xl text-burgundy"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating Toast Notification -->
+    <div id="love-toast"
+        class="fixed bottom-8 left-1/2 -translate-x-1/2 z-[70] pointer-events-none opacity-0 translate-y-4 transition-all duration-300">
+        <div
+            class="glass-card px-6 py-3 rounded-full shadow-xl border border-gold/45 flex items-center gap-2.5 whitespace-nowrap">
+            <span class="text-dusty-rose text-base">♥</span>
+            <span id="love-toast-text" class="text-sm font-medium text-burgundy">Best month of my life!</span>
+        </div>
+    </div>
+    <audio id="bgAudio" loop preload="auto"></audio>
+
+    <div class="music-player" id="musicPlayer">
+        <div class="vinyl-disc"></div>
+        <div class="track-info">
+            <span class="track-title" id="trackTitle">Our Song</span>
+            <span class="track-artist" id="trackArtist">Forever Yours</span>
+        </div>
+        <div class="eq-bars">
+            <span></span><span></span><span></span><span></span>
+        </div>
+        <button class="music-toggle-btn" id="musicToggleBtn" aria-label="Play or pause music">▶</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
